@@ -101,22 +101,6 @@
       </p>
     </article>
 
-    <article class="project-card supporting">
-      <div class="project-head">
-        <h2>skyrise</h2>
-      </div>
-      <p class="project-tag">chezmoi &middot; fish &middot; tmux &middot; infrastructure</p>
-      <p>
-        <span class="field-label">Supporting project.</span> The repeatable
-        dev-environment bootstrap the two projects above are built and
-        deployed on: git/GitHub identity, tmux, fish, Bitwarden, and
-        chezmoi-managed dotfiles, applied identically across a Linux server
-        and a MacBook from one source of truth. chezmoi specifically
-        because it reconciles real Linux/macOS differences from one config
-        rather than maintaining two.
-      </p>
-    </article>
-
   </section>
 
   <section class="ai-section">
@@ -132,6 +116,12 @@
       Code is cheap to produce now. The judgment about what's actually
       correct, and the calls on data-model and security tradeoffs, are the
       work.
+    </p>
+    <p>
+      The environment gets the same treatment: every machine rebuilds from
+      one chezmoi-managed config, the tooling runs in isolated containers,
+      and remote access is zero-trust. A rebuild is a script, not an
+      afternoon.
     </p>
   </section>
 
